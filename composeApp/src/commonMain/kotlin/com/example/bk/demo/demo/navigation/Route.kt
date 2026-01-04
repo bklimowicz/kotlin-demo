@@ -6,7 +6,7 @@ import kotlinx.serialization.Serializable
 @Serializable
 sealed interface Route: NavKey {
     @Serializable
-    data object FirstPlayer: Route, NavKey
+    data object FirstPlayer: Route
     @Serializable
-    data object SecondPlayer: Route, NavKey
+    data object SecondPlayer: Route
 }

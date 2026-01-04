@@ -1,4 +1,4 @@
-package com.example.bk.demo.demo.screen.Player
+package com.example.bk.demo.demo.screen.player
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Text
